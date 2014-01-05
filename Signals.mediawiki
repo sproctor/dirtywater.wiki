@@ -4,7 +4,8 @@ Signals should be created by created by one object and sent to another. We shoul
 
 for drop:
 
-# we send drop signal to hand\n# hand sends a move (to ground) signal to the item
+# we send drop signal to hand
+# hand sends a move (to ground) signal to the item
 # items sends a recieve (self) signal to the ground
 # ground sends a contained (by ground) signal to the item
 
