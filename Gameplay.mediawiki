@@ -1,0 +1,17 @@
+==Topics==
+*[[Characters (gameplay)|Characters]]
+*[[Magic (gameplay)|Magic]]
+*[[Alchemy (gameplay)|Alchemy]]
+*[[Politics (gameplay)|Politics]]
+*[[Newbie (gameplay)|Newbie]]
+*[[Economy (gameplay)|Economy]]
+*[[Construction (gameplay)|Construction]]
+*[[Death (gameplay)|Death]]
+*[[Hiding (gameplay)|Hiding]]
+*[[Combat (gameplay)|Combat]]
+
+==Overview==
+
+We have resolved to avoid the use of numbers in reporting the properties of a character. We feel that this pratice, though extremely common, does not fit in a game that encourages role playing. It is not realistic for a strength or intelligence to be reported by a number and it is also extremely unrealistic for a character to be able to so readily know this information about him or herself in such black and white terms. In reality, people know their own strength by knowing physical feats they have succeeded and failed at in the past and which ones tire them out. Properties of a character will certainly be stored black and white in the code, but reporting will not be a feature in most cases. Where it is, the number will be renamed to a phrase such as weak or very strong.
+
+We also believe that the idea of a level is very silly. We have decided not to have a main level or meter to measure how advanced a character is. Not even hidden in the code (without a means of reporting). This idea, again though popular, is very unrealistic, inappropriate for the flavor of the game, and does not aid game play. Characters should have skill levels in many varying skills and also categories of skills or meta skills. They should inter-operate in well defined manners but no one level will be more important than all the rest. This idea can also be harmful to game play as it encourages the only goal to be to get your character to the next level and is often a distraction from character development aspects that are actually interesting. On a side-note: there may be goals to be reached through advancement. Perhaps you will need to be a certain amount of good at lockpicking and pickpocketing to get certain recognition in the thieves guild, for instance. But this would be a trial thing, not that you would automatically get it when you have a certain amount in the appropriate skills.
