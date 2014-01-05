@@ -1,0 +1,88 @@
+==object description==
+
+Object descriptions are defined as follows:
+<code>
+   type object_desc =
+       ObjectDesc of (object_desc * preposition * noun_desc)
+     | ObjectDescBase of noun_desc
+</code>
+
+==preposition==
+
+The preposition describes the objects location. Prepositions are defined as follows:
+<code>
+   type preposition =
+       Under
+     | On
+     | In
+     | From
+     | Of
+     | Between of (noun_desc * noun_desc * preposition)
+     | Near of (noun_desc * preposition)
+</code>
+
+eww, major thinko that I found when it came time to implement this. Near of (noun_desc * preposition) totally doesn't work. we should be able to say "rock near crayon", so near should take no arguments and between should take an object_desc. this is kind of ugly. either that or all prepositions should take an object_desc. this might be the right thing to do. So as it stands right now we have:
+
+<code>
+   type preposition =
+       Under
+     | On
+     | In
+     | From
+     | Of
+     | Between of noun_desc
+     | Near
+</code>
+
+I think this works pretty well.
+
+This allows Object Descriptions to take the following example form:
+
+<code>(ObjectDesc (ObjectDescBase (["Blue"],"Rock"), (Between (["Red"], "Crayon"), (["Green"], "Crayon"), On), ([],"Table"))</code>
+Which can be read as "The blue rock between the red crayon and the green crayon on the table"
+The parser should be able to parse this statement and turn it into the Object Description given.
+
+An alternate definition of prepositions is as follows:
+<code>
+   type preposition = Under | On | In | From | Of
+   type location =
+       Between of (noun_desc * noun_desc * preposition)
+     | Near of (noun_desc * preposition)
+     | Anywhere of preposition
+</code>
+
+This definition allows us to mandate a function take only a particular piece of the preposition. Certain functions like find are going to be doing very different things when passed a location vs. a preposition (as defined in the recent definition) so it makes sense to allow the type system to enforce this for us. However it does limit our ability to next locations within locations. This power could be given back with an additional type that was the union of preposition and location and locations would take that as their argument. This adds annoying extra data constructors, though. We\'ll just see how it pans out and if this distinction needs to be make.
+
+Discussion needs to be help to nail down in final what the container interface will be and how search for objects and objects physical relationships will be represented.
+
+---++ Containers:
+Containers have been agreed to have the following interface.
+<code>
+   class virtual iContainer =
+     object
+       method virtual add : (Preposition * iContainer -> unit)
+       method virtual remove : (iContainer -> unit)
+       method virtual get : (Preposition -> iContainer list)
+     end
+</code>
+
+All items will implement the iContainer method. Mike found this counter intuitive at first, but Sean pointed out all objects can have things "on" them which in the mud is a form of containment.
+
+The add and remove methods take iConainters, not ObjectDescriptions. This will allow us to use this interface when we don't have an ObjectDescription. It will also force us to keep ObjectDescriptions properly separated.
+
+get returns a list of things that are contained by the object in a way described by the preposition. This makes the containment minimal and the searching algorithm for finding things in a room will be responsible for looking through the list for things that match an ObjectDescription. Having the general perpose get instead of a find method in the container lets us do much more than just find things in containers.
+
+on find/look:
+when we look in a room, we can possibly see more than just what the room contains, but also some of the things contained by other things in the room. ex. a table on a rug. the rug is contained by the room and the table is contained by the rug. You might see something like "You see a table on a rub". so perhaps each preposition container of an object will have a property of shows contents.
+
+this might affect finding. if saying "get candle" gives us the first candle and in the room we see "A red candle in a holder and a broken candle", which candle would we get? room only contains a holder and a broken candle, but the first candle we see is the red candle. we could make our find go like this:
+<tt>
+first object in room<br>
+any visible objects in first object in room<br>
+next object in room<br>
+any visible objects in next object in room<br>
+...<br>
+full search of all objects in first object in room and any of their children, etc<br>
+full search of second object in room<br>
+...<br>
+</tt>
