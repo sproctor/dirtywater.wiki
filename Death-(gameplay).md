@@ -1,7 +1,8 @@
 there are 2 ways to die as of now:
 
-    *brain trauma
-    *some mystical way... spirit or something
+*brain trauma
+
+*some mystical way... spirit or something
 
 brain trauma can be caused by a blow to the head or lack of oxygen
 
