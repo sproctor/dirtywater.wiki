@@ -1,0 +1,18 @@
+==Overview==
+
+Your chances of success are greatly affected by the amount of action in the room, number of people, etc. your proximity to other people, and the proximity of your hiding spot to other people. Typically you need to have something to hide behind to stand any chance of successfully hiding. this object must be specified with the hide command. If no object is specified, you try to hide in the open. this will only be successful against people who are very unperceptive or distracted by something else.
+
+(*note: This applies to other things as well. Learning should distract you. So if you're learning a lot, you won't be able to focus as well on things that you are doing, or at least on peripheral things. This might be anti-fun.)
+
+==Specifics==
+
+===Pitfalls to avoid===
+
+*you cannot hide from someone while they are looking at you (if you try, they will either know exactly where you are, or mostly where you are and notice that you're trying to hide)
+*you cannot hide in an empty room with no cover, unless it is suitably dark, etc
+
+===Positive aspects to incorporate===
+
+*wearing black makes it easy to hide in the dark (or camouflage in the woods, etc)
+*noisy armor or clothing makes it harder to hide, or move without being noticed (but not to remain hidden)
+*bulky armor/clothing makes it harder to hide/sneak'
