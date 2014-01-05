@@ -1,0 +1,17 @@
+okay, let me give a bit more of a premise...
+
+(Everyone should edit this, correct my errors, fill in omissions, etc.)
+
+The world is fairly old: there's a huge city, kind of a citadel with outlying villages, farms, etc. Kind of a hub of commerce for most of the continent. A few trade routes, a main one to the south. Off the main continent are outlying islands, probably with a different history (maybe a merfolk-type race). To the south there's a much smaller town and resources there like mines; to the north is more like a lumbering town; there are some treacherous spots along the path prime for plundering the commerce.
+
+A player has a few basic things: (see [[Characters (gameplay)|Characters]] for more current info) they start off with a class, which has a huge impact and affects their inclination to certain skills, and more. Strength, intelligence, etc are going to be more like skills,  just learned very slowly, and if you don't work on them you'll start to lose them. There should probably be some kind of equilibrium for each character. For example, if you work on everything a lot, they still can't advance to be too high, because having too much intelligence tends to pull down other stats faster. See [[Guild]] and [[Class]] for detailed info on guilds and classes.
+
+You have race and class, and have the option to join a guild, faction and/or job.
+
+[[Race]]: Your race will affect you similar to your class, but just a different variable. Different races have different tendencies. Kind of like a mix of faction and class.
+
+[[Guild]]/[[Class]]: Guilds will be for a certain class. For example, only rogues can become thieves (rogue is the class, thief is the guild), only mages can become illusionists, etc. There won't be any multi-classing. A note here: Adam was talking about thieves guilds spanning classes, so maybe we'll do that, maybe not. The network he was talking about might fit in better as a faction.
+
+[[Faction]]: Similar to political parties. You might have to meet some have requirements to join. It probably won't affect how you learn or train, nor give you abilities. Although some kind of influence could be based off of your faction. Let's say I'm part of some government faction and I get arrested, I could use a favor I'm owed to get out of it.
+
+my semi-original idea: Clerics and psionicists would be the same class. Clerics would use the faith in their God to do the abilities, but Psionicists would use their understanding to perform the same abilities (give or take). They have different abilities, but they use the same basic process. They just understand how they achieve their results differently: Clerics think their God did it, or enabled them to do it, while Psionicists think they did it with their mind. We'll leave the real reason things happen intentionally vague and have some dialogue between the two guilds as to what the truth is.
