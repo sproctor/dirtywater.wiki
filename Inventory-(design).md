@@ -1,4 +1,4 @@
-A plain character with no items has several innate slots that can be filled giving that character some benefits. Slots for a character might vary slightly based on race. For example a Human might have two hand slots, whereas a Trikreen might have four hand slots.
+A plain character with no items has several innate slots that can be filled by items, giving that character whatever benefits are granted by said items. Slots for a character might vary somewhat based on race. For example a Human might have two hand slots, whereas a Tri-Kreen might have four hand slots.
 
 Taking a human as an example, some slots that can be used to contain other items might be a foot slot, where the character can put boots. Hand slots where the character can carry almost any kind of item. A waste slot where the character can put a belt. Head slot for a hat or helmet, etc. There is a total carrying capacity, measured in weight, for the character, which is a function of the character's strength.
 
